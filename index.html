@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Small Cup</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <div class="summary">
+        <section class="status" aria-live="polite">
+          <p class="label">Small Cup</p>
+          <h1 id="progressText">17 cups to go</h1>
+          <p id="detailText">6oz each - stop at 8:00 PM</p>
+        </section>
+
+        <section class="action">
+          <button id="primaryButton" type="button">I'm awake</button>
+          <p id="nextText" class="next">Start when you wake up.</p>
+        </section>
+
+        <button id="resetButton" class="reset is-hidden" type="button" aria-hidden="true" tabindex="-1">Reset</button>
+      </div>
+
+      <section id="schedule" class="schedule" aria-label="Drink schedule"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
